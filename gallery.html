@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Gaming Hub</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/gallery.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">Gaming<span>Hub</span></a>
+            <div class="nav-toggle" id="navToggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="games.html">Games</a></li>
+                <li><a href="gallery.html" class="active">Gallery</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Gallery Section -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Game Gallery</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://sm.ign.com/ign_in/cover/c/cyberpunk-/cyberpunk-2077-ultimate-edition_ywdp.jpg" alt="Cyberpunk 2077 Gameplay">
+                    <div class="gallery-overlay">
+                        <h3>Cyberpunk 2077</h3>
+                        <p>Experience Night City in this open-world action-adventure RPG set in a dystopian future.</p>
+                        <span class="game-category">RPG • Action • Open World</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/ad9240e088f953a84aee814034c50a6a92bf4516/header.jpg?t=1761131270" alt="The Witcher 3: Wild Hunt">
+                    <div class="gallery-overlay">
+                        <h3>The Witcher 3: Wild Hunt</h3>
+                        <p>As Geralt of Rivia, track down the child of prophecy in this award-winning RPG.</p>
+                        <span class="game-category">RPG • Fantasy • Open World</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://image.api.playstation.com/vulcan/ap/rnd/202502/1900/631436cfbc1d64659c778e3783f29fafad6022145e0ffec8.jpg" alt="Forza Horizon 5">
+                    <div class="gallery-overlay">
+                        <h3>Forza Horizon 5</h3>
+                        <p>Race across vibrant landscapes in the ultimate open-world racing experience.</p>
+                        <span class="game-category">Racing • Open World • Simulation</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1962663/54bd6a40eb3759aca46966aadd4c4d0d84b2713e/header.jpg?t=1760458556" alt="Call of Duty: Warzone">
+                    <div class="gallery-overlay">
+                        <h3>Call of Duty: Warzone</h3>
+                        <p>Battle it out in this intense battle royale with fast-paced combat and tactical gameplay.</p>
+                        <span class="game-category">FPS • Battle Royale • Multiplayer</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://4kwallpapers.com/images/wallpapers/the-last-of-us-part-2048x2048-13727.jpg" alt="The Last of Us Part II">
+                    <div class="gallery-overlay">
+                        <h3>The Last of Us Part II</h3>
+                        <p>Survive in a post-apocalyptic world in this emotional action-adventure game.</p>
+                        <span class="game-category">Action • Adventure • Survival</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://4kwallpapers.com/images/wallpapers/red-dead-redemption-3840x2160-10885.jpg" alt="Red Dead Redemption 2">
+                    <div class="gallery-overlay">
+                        <h3>Red Dead Redemption 2</h3>
+                        <p>Arthur Morgan's journey through the Wild West in this epic open-world adventure.</p>
+                        <span class="game-category">Action • Adventure • Western</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Gaming Hub</h3>
+                    <p>Your ultimate destination for all things gaming. Join our community and never miss an update!</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="games.html">Games</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Connect With Us</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-icon">Discord</a>
+                        <a href="#" class="social-icon">Twitter</a>
+                        <a href="#" class="social-icon">Twitch</a>
+                        <a href="#" class="social-icon">YouTube</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Gaming Hub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.addEventListener('DOMContentLoaded', function() {
+            const navToggle = document.getElementById('navToggle');
+            const navLinks = document.getElementById('navLinks');
+
+            navToggle.addEventListener('click', () => {
+                navLinks.classList.toggle('active');
+                navToggle.classList.toggle('active');
+            });
+        });
+    </script>
+</body>
+</html>

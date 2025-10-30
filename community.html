@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community - Gaming Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="community.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">Gaming<span>Hub</span></a>
+            <div class="nav-toggle" id="navToggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="games.html"><i class="fas fa-gamepad"></i> Games</a></li>
+                <li><a href="gallery.html"><i class="fas fa-images"></i> Gallery</a></li>
+                <li><a href="events.html"><i class="fas fa-calendar-day"></i> Events</a></li>
+                <li><a href="about.html"><i class="fas fa-info-circle"></i> About</a></li>
+                <li><a href="community.html" class="active"><i class="fas fa-users"></i> Community</a></li>
+                <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="community-hero">
+        <div class="container">
+            <h1><i class="fas fa-users"></i> Join Our Gaming Community</h1>
+            <p>Connect with thousands of gamers worldwide across multiple platforms</p>
+        </div>
+    </header>
+
+    <!-- Community Platforms -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title"><i class="fas fa-globe"></i> Our Community Platforms</h2>
+            
+            <div class="platforms-grid">
+                <!-- Discord -->
+                <div class="platform-card discord">
+                    <div class="platform-icon">
+                        <i class="fab fa-discord"></i>
+                    </div>
+                    <h3>Discord Server</h3>
+                    <p>Join our active Discord community with dedicated channels for different games, voice chats, and events.</p>
+                    <div class="platform-stats">
+                        <span><i class="fas fa-users"></i> 15,000+ Members</span>
+                        <span><i class="fas fa-comments"></i> 50+ Channels</span>
+                    </div>
+                    <a href="#" class="btn btn-discord"><i class="fab fa-discord"></i> Join Discord</a>
+                </div>
+
+                <!-- Social Media -->
+                <div class="platform-card social">
+                    <div class="platform-icon">
+                        <i class="fas fa-hashtag"></i>
+                    </div>
+                    <h3>Social Media</h3>
+                    <p>Follow us on various social platforms for the latest updates, memes, and community highlights.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-btn twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-btn instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-btn facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-btn tiktok"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+
+                <!-- Forums -->
+                <div class="platform-card forums">
+                    <div class="platform-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>Community Forums</h3>
+                    <p>Engage in discussions, share strategies, and connect with like-minded gamers in our forums.</p>
+                    <ul class="forum-stats">
+                        <li><i class="fas fa-comment-dots"></i> 50,000+ Threads</li>
+                        <li><i class="fas fa-comment-alt"></i> 1M+ Messages</li>
+                        <li><i class="fas fa-user"></i> 100,000+ Members</li>
+                    </ul>
+                    <a href="#" class="btn btn-forum"><i class="fas fa-sign-in-alt"></i> Visit Forums</a>
+                </div>
+
+                <!-- Twitch -->
+                <div class="platform-card twitch">
+                    <div class="platform-icon">
+                        <i class="fab fa-twitch"></i>
+                    </div>
+                    <h3>Twitch Community</h3>
+                    <p>Watch live streams, esports tournaments, and join our weekly community gaming nights.</p>
+                    <div class="stream-stats">
+                        <div class="stream-stat">
+                            <i class="fas fa-eye"></i>
+                            <div>
+                                <span class="stat-number">10K+</span>
+                                <span class="stat-label">Weekly Viewers</span>
+                            </div>
+                        </div>
+                        <div class="stream-stat">
+                            <i class="fas fa-broadcast-tower"></i>
+                            <div>
+                                <span class="stat-number">50+</span>
+                                <span class="stat-label">Streamers</span>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#" class="btn btn-twitch"><i class="fab fa-twitch"></i> Follow on Twitch</a>
+                </div>
+
+                <!-- YouTube -->
+                <div class="platform-card youtube">
+                    <div class="platform-icon">
+                        <i class="fab fa-youtube"></i>
+                    </div>
+                    <h3>YouTube Channel</h3>
+                    <p>Subscribe for game guides, tutorials, esports highlights, and community spotlights.</p>
+                    <div class="youtube-stats">
+                        <div class="youtube-stat">
+                            <i class="fas fa-users"></i>
+                            <span>500K+ Subscribers</span>
+                        </div>
+                        <div class="youtube-stat">
+                            <i class="fas fa-play-circle"></i>
+                            <span>1K+ Videos</span>
+                        </div>
+                    </div>
+                    <a href="#" class="btn btn-youtube"><i class="fab fa-youtube"></i> Subscribe</a>
+                </div>
+
+                <!-- Steam Group -->
+                <div class="platform-card steam">
+                    <div class="platform-icon">
+                        <i class="fab fa-steam"></i>
+                    </div>
+                    <h3>Steam Community</h3>
+                    <p>Join our Steam group for game nights, giveaways, and to find teammates for your favorite games.</p>
+                    <div class="steam-stats">
+                        <div class="steam-stat">
+                            <i class="fas fa-gamepad"></i>
+                            <div>
+                                <span class="stat-number">100+</span>
+                                <span class="stat-label">Game Nights</span>
+                            </div>
+                        </div>
+                        <div class="steam-stat">
+                            <i class="fas fa-gift"></i>
+                            <div>
+                                <span class="stat-number">Monthly</span>
+                                <span class="stat-label">Giveaways</span>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#" class="btn btn-steam"><i class="fab fa-steam"></i> Join Group</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Features -->
+    <section class="community-features-section">
+        <div class="container">
+            <h2 class="section-title"><i class="fas fa-star"></i> Community Features</h2>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3>Tournaments</h3>
+                    <p>Compete in weekly tournaments with cash prizes and exclusive rewards.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Clans & Guilds</h3>
+                    <p>Join or create a clan to team up with players who share your playstyle.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>Rewards Program</h3>
+                    <p>Earn points for participation and redeem them for exclusive in-game items.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h3>Events Calendar</h3>
+                    <p>Never miss out on community events, game nights, and special streams.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials-section">
+        <div class="container">
+            <h2 class="section-title"><i class="fas fa-quote-left"></i> What Our Community Says</h2>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left quote-icon"></i>
+                        <p>I've met some of my best gaming buddies through this community. The tournaments are well-organized and the community is super welcoming!</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/women/32.jpg" alt="Alex M.">
+                        <div class="author-info">
+                            <h4>Alex M.</h4>
+                            <p>Member since 2021</p>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left quote-icon"></i>
+                        <p>The Discord server is always active with friendly people. Found my perfect squad for ranked matches here. 10/10 would recommend!</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Jamie R.">
+                        <div class="author-info">
+                            <h4>Jamie R.</h4>
+                            <p>Member since 2022</p>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left quote-icon"></i>
+                        <p>As a streamer, this community has helped me grow my channel and connect with amazing viewers. The support is incredible!</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Taylor K.">
+                        <div class="author-info">
+                            <h4>Taylor K.</h4>
+                            <p>Member & Content Creator</p>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Join Our Gaming Community?</h2>
+                <p>Connect with thousands of gamers, join exciting events, and be part of something amazing!</p>
+                <div class="cta-buttons">
+                    <a href="#" class="btn btn-primary"><i class="fas fa-user-plus"></i> Create Account</a>
+                    <a href="#" class="btn btn-outline"><i class="fas fa-comments"></i> Chat with Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Gaming Hub</h3>
+                    <p>Your ultimate destination for all things gaming. Join our community and never miss an update!</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="games.html">Games</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Connect With Us</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-icon">Discord</a>
+                        <a href="#" class="social-icon">Twitter</a>
+                        <a href="#" class="social-icon">Twitch</a>
+                        <a href="#" class="social-icon">YouTube</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Gaming Hub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.addEventListener('DOMContentLoaded', function() {
+            const navToggle = document.getElementById('navToggle');
+            const navLinks = document.getElementById('navLinks');
+
+            navToggle.addEventListener('click', () => {
+                navLinks.classList.toggle('active');
+                navToggle.classList.toggle('active');
+            });
+        });
+    </script>
+</body>
+</html>
